@@ -202,8 +202,11 @@ If you find this work useful in your research, please cite:
 @article{huang2025improving,
   title={Improving Robustness to Out-of-Distribution States in Imitation Learning via Deep Koopman-Boosted Diffusion Policy},
   author={Huang, Dianye and Navab, Nassir and Jiang, Zhongliang},
-  journal={arXiv preprint arXiv:2511.00555},
+  journal={IEEE Transactions on Robotics},
   year={2025}
+  volume={41},
+  pages={6680-6692},
+  doi={10.1109/TRO.2025.3629819}
 }
 ```
 
